@@ -1,0 +1,24 @@
+{
+  "_instructions": "SAMPLE DATA ONLY. This file shows the shape of a completed site.json using a clearly fictional business. Every value below is an invented example for illustration — none of it is real, and none of it may be copied into a real audit. Replace every value with real facts from the actual site, Google Search Console, the site owner, or a dated crawl. If a real value is unknown, leave it blank in site.json instead of keeping the sample value.",
+  "site_name": "Example Outdoor Store (sample)",
+  "domain": "example-outdoor-store.example (sample)",
+  "primary_url": "https://www.example-outdoor-store.example/ (sample)",
+  "platform_cms": "Example CMS name and version (sample — replace with the real platform)",
+  "site_type": "Example e-commerce store (sample)",
+  "target_countries_languages": [
+    "Example country / example language (sample)"
+  ],
+  "gsc_property": "Example Search Console property, e.g. sc-domain:example-outdoor-store.example (sample)",
+  "sitemap_url": "https://www.example-outdoor-store.example/sitemap.xml (sample)",
+  "robots_txt_url": "https://www.example-outdoor-store.example/robots.txt (sample)",
+  "staging_url": "https://staging.example-outdoor-store.example/ (sample — or leave blank if there is no staging site)",
+  "developer_contact": "Example developer name / email / ticket system (sample)",
+  "known_issues": [
+    "Example known issue described in plain words, with the date it was noticed (sample)"
+  ],
+  "recent_changes": [
+    "Example recent change with a date, e.g. theme update, migration, redirect change (sample)"
+  ],
+  "ai_crawler_policy": "Example policy in plain words: which AI crawlers are allowed or blocked in robots.txt, decided by the site owner (sample)",
+  "notes": "Example notes: anything a technical audit must know before starting (sample)"
+}

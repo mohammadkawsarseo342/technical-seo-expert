@@ -1,0 +1,18 @@
+{
+  "_instructions": "Fill every field from real facts only (the live site, Google Search Console, the site owner, or a dated crawl). Leave a field blank (empty string or empty array) if it is unknown — do not guess, do not copy values from site-example.json, and do not invent numbers. When a skill reads this file, any blank field must be reported as 'not checked' or 'unknown', never filled in by assumption. Update this file whenever the site, platform, or known issues change, and note the change in recent_changes with a date.",
+  "site_name": "",
+  "domain": "",
+  "primary_url": "",
+  "platform_cms": "",
+  "site_type": "",
+  "target_countries_languages": [],
+  "gsc_property": "",
+  "sitemap_url": "",
+  "robots_txt_url": "",
+  "staging_url": "",
+  "developer_contact": "",
+  "known_issues": [],
+  "recent_changes": [],
+  "ai_crawler_policy": "",
+  "notes": ""
+}
